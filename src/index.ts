@@ -4,7 +4,7 @@
  * ═══════════════════════════════════════════════════════════════════════════════
  *
  * Copyright (c) 2026 Terranova Defence Inc.. All rights reserved.
- * Part of the CSGA Global MCP Ecosystem.
+ * Part of the MEOK AI Labs MCP Ecosystem.
  *
  * LEGAL NOTICE: This software is provided for informational and advisory
  * purposes only. It does not constitute legal, regulatory, or professional
